@@ -63,9 +63,9 @@ npm start
 - [x] Inisialisasi Repositori Frontend & Backend
 - [x] Pembuatan UI/UX Camera Scanner Screen
 - [x] Backend endpoint untuk simulasi OCR dan Database Struct
-- [ ] Implementasi Halaman Home / Dashboard
-- [ ] Integrasi Grafik Pertumbuhan dengan `victory-native`
-- [ ] Ekspor Laporan via PDF/CSV & Integrasi *Share* WhatsApp
+- [x] Implementasi Halaman Home / Dashboard
+- [x] Integrasi Grafik Pertumbuhan dengan `victory-native`
+- [x] Ekspor Laporan via PDF/CSV & Integrasi *Share* WhatsApp
 
 ---
 *Dibuat untuk memudahkan Peternak Indonesia dengan Teknologi 🇮🇩*
