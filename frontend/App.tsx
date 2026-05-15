@@ -1,23 +1,16 @@
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
-import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { CameraScanScreen } from './src/screens/CameraScanScreen';
-import { StatusBar } from 'expo-status-bar';
-
-const Stack = createNativeStackNavigator();
+import RootNavigator from './src/navigation/RootNavigator';
+import ToastContainer from './src/components/Toast';
+import { View } from 'react-native';
 
 export default function App() {
   return (
-    <NavigationContainer>
-      <StatusBar style="light" />
-      <Stack.Navigator>
-        {/* Kita langsung arahkan ke CameraScanScreen sebagai halaman utama untuk testing */}
-        <Stack.Screen 
-          name="CameraScan" 
-          component={CameraScanScreen} 
-          options={{ headerShown: false }} 
-        />
-      </Stack.Navigator>
-    </NavigationContainer>
+    <View style={{ flex: 1 }}>
+      <NavigationContainer>
+        <RootNavigator />
+      </NavigationContainer>
+      <ToastContainer />
+    </View>
   );
 }
